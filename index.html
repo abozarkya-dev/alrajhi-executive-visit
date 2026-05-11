@@ -1,0 +1,484 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Al Rajhi Executive Visit</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#050505;
+    color:white;
+    font-family:'Inter',sans-serif;
+    overflow-x:hidden;
+}
+
+.tabs{
+    position:sticky;
+    top:0;
+    z-index:100;
+    display:flex;
+    background:rgba(5,5,5,.96);
+    border-bottom:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+}
+
+.tab{
+    padding:20px 28px;
+    cursor:pointer;
+    font-size:11px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:rgba(255,255,255,.45);
+    border-bottom:2px solid transparent;
+    transition:.25s ease;
+    font-weight:600;
+}
+
+.tab.active{
+    color:#fff;
+    border-bottom:2px solid #fff;
+}
+
+.panel{
+    display:none;
+}
+
+.panel.active{
+    display:block;
+}
+
+.hero{
+    padding:64px 64px 42px;
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.label{
+    font-size:11px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(255,255,255,.38);
+    margin-bottom:20px;
+}
+
+.hero-title{
+    font-family:'DM Serif Display',serif;
+    font-size:62px;
+    line-height:1.05;
+    margin-bottom:20px;
+}
+
+.hero-sub{
+    max-width:900px;
+    color:rgba(255,255,255,.58);
+    line-height:1.8;
+    font-size:15px;
+}
+
+.content{
+    padding:48px 64px 80px;
+}
+
+.section{
+    margin-bottom:54px;
+}
+
+.section-title{
+    font-size:11px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:rgba(255,255,255,.38);
+    margin-bottom:20px;
+    border-bottom:1px solid rgba(255,255,255,.08);
+    padding-bottom:12px;
+}
+
+.card{
+    border:1px solid rgba(255,255,255,.08);
+    background:rgba(255,255,255,.02);
+    border-radius:8px;
+    padding:26px;
+    margin-bottom:18px;
+}
+
+.card-title{
+    font-size:22px;
+    font-weight:600;
+    margin-bottom:8px;
+}
+
+.card-sub{
+    color:rgba(255,255,255,.5);
+    font-size:13px;
+    margin-bottom:20px;
+}
+
+.welcome{
+    font-size:18px;
+    line-height:1.9;
+    color:rgba(255,255,255,.72);
+    max-width:860px;
+}
+
+.bullet{
+    display:flex;
+    gap:14px;
+    margin-bottom:14px;
+    align-items:flex-start;
+}
+
+.mark{
+    font-weight:700;
+}
+
+.text{
+    color:rgba(255,255,255,.72);
+    line-height:1.75;
+    font-size:14px;
+}
+
+.text strong{
+    color:white;
+}
+
+.people-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:18px;
+}
+
+.person{
+    border:1px solid rgba(255,255,255,.08);
+    background:rgba(255,255,255,.02);
+    border-radius:8px;
+    padding:24px;
+}
+
+.person-name{
+    font-size:18px;
+    font-weight:600;
+    margin-bottom:6px;
+}
+
+.person-title{
+    color:rgba(255,255,255,.55);
+    font-size:13px;
+    line-height:1.7;
+}
+
+.footer{
+    border-top:1px solid rgba(255,255,255,.08);
+    padding:24px 64px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:rgba(255,255,255,.3);
+    font-size:11px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+}
+
+@media(max-width:900px){
+
+.hero{
+    padding:42px 28px 32px;
+}
+
+.content{
+    padding:32px 28px 60px;
+}
+
+.hero-title{
+    font-size:42px;
+}
+
+.footer{
+    padding:24px 28px;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+}
+
+.tabs{
+    overflow:auto;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="tabs">
+    <div class="tab active" onclick="switchTab(event,'welcome')">Welcome Message</div>
+    <div class="tab" onclick="switchTab(event,'agenda')">Agenda of the Day</div>
+    <div class="tab" onclick="switchTab(event,'guests')">Guests & CEO Office Info</div>
+</div>
+
+<!-- Welcome -->
+<div class="panel active" id="panel-welcome">
+
+    <div class="hero">
+        <div class="label">Accenture Innovation Center · Riyadh</div>
+        <div class="hero-title">Welcome</div>
+        <div class="hero-sub">Al Rajhi Executive Visit · KAFD · Riyadh</div>
+    </div>
+
+    <div class="content">
+
+        <div class="section">
+            <div class="section-title">Welcome Message</div>
+
+            <div class="card">
+                <div class="welcome">
+                    Welcome to the Accenture Innovation Center in Riyadh. It is our privilege to host the Al Rajhi Bank leadership delegation for today’s executive discussion on AI, innovation, and the future of financial services.
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <div>Accenture · KAFD Riyadh</div>
+        <div>Executive Leadership Experience</div>
+    </div>
+
+</div>
+
+<!-- Agenda -->
+<div class="panel" id="panel-agenda">
+
+    <div class="hero">
+        <div class="label">Breakdown</div>
+        <div class="hero-title">Agenda of the Day</div>
+        <div class="hero-sub">
+            Executive-level discussion tailored for Al Rajhi Bank leadership, focused on AI transformation, banking impact, and strategic leadership decisions.
+        </div>
+    </div>
+
+    <div class="content">
+
+        <div class="section">
+            <div class="section-title">Session 01 · AI Leadership Context</div>
+
+            <div class="card">
+                <div class="card-title">The State of AI — What’s Real, What’s Next</div>
+                <div class="card-sub">Ali Nehme · Managing Director · AI Center of Excellence</div>
+
+                <div class="bullet">
+                    <div class="mark">—</div>
+                    <div class="text">
+                        AI is now the <strong>fastest-adopted technology in history</strong>, transforming enterprise operations and customer engagement globally.
+                    </div>
+                </div>
+
+                <div class="bullet">
+                    <div class="mark">—</div>
+                    <div class="text">
+                        The market is rapidly moving beyond chatbots into autonomous AI agents capable of planning, reasoning, and executing workflows.
+                    </div>
+                </div>
+
+                <div class="bullet">
+                    <div class="mark">—</div>
+                    <div class="text">
+                        Discussion on the strategic decisions Gulf institutions must make between now and 2028 regarding enterprise readiness and scalable AI impact.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Session 02 · AI in Financial Services</div>
+
+            <div class="card">
+                <div class="card-title">AI in Financial Services</div>
+                <div class="card-sub">David Levi · Managing Director · Financial Services Middle East Lead</div>
+
+                <div class="bullet">
+                    <div class="mark">—</div>
+                    <div class="text">
+                        Banking currently represents the largest AI opportunity across industries, with significant automation and augmentation potential.
+                    </div>
+                </div>
+
+                <div class="bullet">
+                    <div class="mark">—</div>
+                    <div class="text">
+                        Leading global banks are already demonstrating measurable enterprise impact through AI-driven operations and workforce enablement.
+                    </div>
+                </div>
+
+                <div class="bullet">
+                    <div class="mark">—</div>
+                    <div class="text">
+                        Discussion on implications for Al Rajhi Bank across operational efficiency, compliance, forecasting, and customer experience.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Session 03 · AI in Action</div>
+
+            <div class="card">
+                <div class="card-title">Making it Real — Live Demonstration</div>
+                <div class="card-sub">Accenture Innovation Center</div>
+
+                <div class="bullet">
+                    <div class="mark">—</div>
+                    <div class="text">
+                        A live demonstration showing how AI augments executive judgment across intelligence, strategy, and communications — simultaneously.
+                    </div>
+                </div>
+
+                <div class="bullet">
+                    <div class="mark">—</div>
+                    <div class="text">
+                        Built around Al Rajhi Bank’s own context and enterprise priorities, highlighting how AI can accelerate leadership decision-making and operational effectiveness.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <div>Prepared for Al Rajhi Executive Leadership</div>
+        <div>Accenture Innovation Center · Riyadh</div>
+    </div>
+
+</div>
+
+<!-- Guests -->
+<div class="panel" id="panel-guests">
+
+    <div class="hero">
+        <div class="label">Guests & Arrival Information</div>
+        <div class="hero-title">Executive Delegation</div>
+        <div class="hero-sub">
+            Senior Accenture leadership attending the Al Rajhi executive session at the Accenture Innovation Center, KAFD Riyadh.
+        </div>
+    </div>
+
+    <div class="content">
+
+        <div class="section">
+            <div class="section-title">Guest Delegation</div>
+
+            <div class="people-grid">
+
+                <div class="person">
+                    <div class="person-name">Omar Boulos</div>
+                    <div class="person-title">CEO · Accenture Middle East & Africa</div>
+                </div>
+
+                <div class="person">
+                    <div class="person-name">Liza Eberle</div>
+                    <div class="person-title">Managing Director & Head of Innovation</div>
+                </div>
+
+                <div class="person">
+                    <div class="person-name">Ali Nehme</div>
+                    <div class="person-title">Managing Director · AI Center of Excellence</div>
+                </div>
+
+                <div class="person">
+                    <div class="person-name">David Levi</div>
+                    <div class="person-title">Managing Director · Financial Services Middle East Lead</div>
+                </div>
+
+                <div class="person">
+                    <div class="person-name">Abdullah Alamoudi</div>
+                    <div class="person-title">Managing Director & Client Account Lead for Al Rajhi Bank</div>
+                </div>
+
+                <div class="person">
+                    <div class="person-name">Vidya Krishnan</div>
+                    <div class="person-title">Managing Director · Generative AI</div>
+                </div>
+
+                <div class="person">
+                    <div class="person-name">Maurizio Salvaderi</div>
+                    <div class="person-title">Managing Director · Accenture Technology Middle East</div>
+                </div>
+
+                <div class="person">
+                    <div class="person-name">Ashish Goyal</div>
+                    <div class="person-title">Senior Manager · AI Lead</div>
+                </div>
+
+                <div class="person">
+                    <div class="person-name">Abozar Kya</div>
+                    <div class="person-title">Senior Manager · Accenture Innovation</div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">CEO Office Information</div>
+
+            <div class="card">
+
+                <div class="card-title">Directions & Arrival</div>
+
+                <div class="bullet">
+                    <div class="mark">—</div>
+                    <div class="text">
+                        Strategically located, the Accenture Innovation Center at <strong>KAFD 3.09</strong> is accessible via Northern Ring Road, King Fahd Road, and Al Thumamah Road.
+                    </div>
+                </div>
+
+                <div class="bullet">
+                    <div class="mark">—</div>
+                    <div class="text">
+                        <strong>Address:</strong><br>
+                        Level 9, 3.09, District 3<br>
+                        King Abdullah Financial District<br>
+                        Riyadh, Saudi Arabia
+                    </div>
+                </div>
+
+                <div class="bullet">
+                    <div class="mark">—</div>
+                    <div class="text">
+                        Dedicated <strong>valet service will be available for all guests</strong> upon arrival.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <div>KAFD · Riyadh · Saudi Arabia</div>
+        <div>Accenture Innovation Center</div>
+    </div>
+
+</div>
+
+<script>
+function switchTab(event, tab){
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+
+    event.currentTarget.classList.add('active');
+    document.getElementById('panel-' + tab).classList.add('active');
+}
+</script>
+
+</body>
+</html>
